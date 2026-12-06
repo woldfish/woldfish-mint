@@ -46,14 +46,17 @@
       </a>
       <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <ul>
-          <li><a href="#top">Beranda</a></li>
+          <li><a href="#top" class="active">Beranda</a></li>
           <li><a href="#about-token">Tentang</a></li>
           <li><a href="#fitur">Fitur</a></li>
-          <li><a href="#pool">Pool &amp; Harga</a></li>
+          <li><a href="pool.html">Pool</a></li>
           <li><a href="mint.html">Mint</a></li>
           <li><a href="nft.html">NFT</a></li>
+          <li><a href="cara-dapat.html">Cara</a></li>
+          <li><a href="bukti.html">Bukti</a></li>
+          <li><a href="update.html">Update</a></li>
+          <li><a href="komunitas.html">Komunitas</a></li>
           <li><a href="whitepaper.html">Whitepaper</a></li>
-          <li><a href="#komunitas">Komunitas</a></li>
         </ul>
       </nav>
       <label class="lang-wrap">
@@ -121,7 +124,7 @@
           </div>
           <div class="hero-actions">
             <a class="btn btn-gold" href="https://bscscan.com/address/0x38C36a2Ea9B80c984f8ec51Bc71a1019E53C92b5" target="_blank" rel="noopener">Lihat Pool di BscScan</a>
-            <a class="btn btn-outline" href="#contracts">Lihat Kontrak</a>
+            <a class="btn btn-outline" href="pool.html#contracts">Lihat Kontrak</a>
           </div>
         </div>
         <div class="hero-slide" data-slide="2">
@@ -208,296 +211,24 @@
           <div class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
           <h3>Pool Terkunci</h3>
           <p>LP burned 20 November 2026 — likuiditas WFISH/BNB di PancakeSwap terkunci selamanya.</p>
-          <a class="read-more" href="#pool">Lihat Pool →</a>
+          <a class="read-more" href="pool.html">Lihat Pool →</a>
         </div>
         <div class="feat-card">
           <div class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
           <h3>Harga Transparan</h3>
           <p>Harga mengikuti pool PancakeSwap. Semua angka di halaman ini dibaca langsung dari blockchain.</p>
-          <a class="read-more" href="#pool">Cek Harga →</a>
+          <a class="read-more" href="pool.html">Cek Harga →</a>
         </div>
         <div class="feat-card">
           <div class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
           <h3>Komunitas X / Telegram</h3>
           <p>Ikuti pengumuman resmi di X @woldfishcoins dan Telegram t.me/WorldFishmint.</p>
-          <a class="read-more" href="#komunitas">Gabung →</a>
+          <a class="read-more" href="komunitas.html">Gabung →</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ 6. COUNTER — 4 ANGKA ============ -->
-  <section class="counter" aria-label="On-chain figures">
-    <div class="container">
-      <div class="counter-grid">
-        <div><div class="num">1,000,000,000</div><div class="lbl">Total Supply WFISH</div><div class="sub">Fixed, tidak bisa ditambah</div></div>
-        <div><div class="num">29,218,782</div><div class="lbl">WFISH di Pool</div><div class="sub">PancakeSwap WFISH/BNB</div></div>
-        <div><div class="num">0.0011777</div><div class="lbl">BNB di Pool</div><div class="sub">Harga 0.000000000040311 BNB/WFISH</div></div>
-        <div><div class="num">5</div><div class="lbl">Paid Mints Terjual</div><div class="sub">242 tersisa dari 247</div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 7. MINT — PINDAH KE mint.html ============ -->
-  <section class="padding bg-grey bd-bottom" id="mint" aria-label="Mint">
-    <div class="container">
-      <div class="sec-head">
-        <span class="chip">Mint</span>
-        <h2>Mint &amp; Klaim — <span>Live On-Chain</span></h2>
-        <p>Paid mint 0,0002 BNB untuk 2.000.000 WFISH + 1 NFT + bonus 7 hari — sekarang di halaman sendiri.</p>
-      </div>
-      <div class="nft-cta">
-        <a class="btn btn-gold" href="mint.html">Buka Halaman Mint →</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="padding bd-bottom" id="pool" aria-labelledby="contracts-title">
-    <div class="container">
-      <div class="sec-head">
-        <span class="chip">On-Chain</span>
-        <h2 id="contracts-title">Pool &amp; Kontrak</h2>
-        <p>Every address below is a contract on BNB Smart Chain. Check them on BscScan before you transact.</p>
-      </div>
-      <div class="verify-banner">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M9 11.5l2 2 4-4.5"/></svg>
-        <p><strong>Verified on Sourcify (Perfect Match).</strong> All core contracts are verified. The liquidity pool tokens are burned, so the pool is locked forever. <span class="verified-badge">✓ Sourcify 4/4 Perfect Match</span></p>
-      </div>
-      <h3 class="game-h3" id="alamat-title" data-i18n="addrTitle">Official Addresses</h3>
-      <div class="table-scroll">
-        <table class="data" id="contracts">
-          <thead>
-            <tr><th>Kontrak / Pool</th><th>Alamat</th><th>Detail</th><th></th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><span class="coin-cell"><img src="assets/wfish-coin.webp" alt="" width="25" height="25" />WFISH / BNB Pool</span></td>
-              <td class="addr">0x38C36a2Ea9B80c984f8ec51Bc71a1019E53C92b5</td>
-              <td>29,218,782 WFISH + 0.0011777 BNB · 0.000000000040311 BNB/WFISH · LP burned</td>
-              <td><span class="row-actions"><button type="button" class="btn-mini" data-copy="0x38C36a2Ea9B80c984f8ec51Bc71a1019E53C92b5"><span class="copy-label">Copy</span></button><a class="btn-mini" href="https://bscscan.com/address/0x38C36a2Ea9B80c984f8ec51Bc71a1019E53C92b5" target="_blank" rel="noopener">BscScan</a></span></td>
-            </tr>
-            <tr>
-              <td><span class="coin-cell"><img src="assets/wfish-coin.webp" alt="" width="25" height="25" />WFISH Token</span></td>
-              <td class="addr">0x05492d04c520677cc37fff0f38e3061ee25ff301</td>
-              <td>Total supply 1,000,000,000 WFISH (fixed)</td>
-              <td><span class="row-actions"><button type="button" class="btn-mini" data-copy="0x05492d04c520677cc37fff0f38e3061ee25ff301"><span class="copy-label">Copy</span></button><a class="btn-mini" href="https://bscscan.com/address/0x05492d04c520677cc37fff0f38e3061ee25ff301" target="_blank" rel="noopener">BscScan</a></span></td>
-            </tr>
-            <tr>
-              <td>Paid Mint Contract (v3)</td>
-              <td class="addr">0x732C78243e60364Cf06AaA39AaaCec9f92B9Dc97</td>
-              <td>0.0002 BNB → 2,000,000 WFISH + 1 NFT + bonus 7 hari · 5 sold, 242 left</td>
-              <td><span class="row-actions"><button type="button" class="btn-mini" data-copy="0x732C78243e60364Cf06AaA39AaaCec9f92B9Dc97"><span class="copy-label">Copy</span></button><a class="btn-mini" href="https://bscscan.com/address/0x732C78243e60364Cf06AaA39AaaCec9f92B9Dc97" target="_blank" rel="noopener">BscScan</a></span></td>
-            </tr>
-            <tr>
-              <td>Woldfish NFT</td>
-              <td class="addr">0x29c52529a7956b9ca939f085df63d15cbc4395f0</td>
-              <td>Koleksi 1.000 NFT · 5 rarity · metadata di IPFS</td>
-              <td><span class="row-actions"><button type="button" class="btn-mini" data-copy="0x29c52529a7956b9ca939f085df63d15cbc4395f0"><span class="copy-label">Copy</span></button><a class="btn-mini" href="https://bscscan.com/address/0x29c52529a7956b9ca939f085df63d15cbc4395f0" target="_blank" rel="noopener">BscScan</a></span></td>
-            </tr>
-            <tr>
-              <td>Automatic WD Contract</td>
-              <td class="addr">0xac6e14b818eec3a6f265441e196492891949dcc8</td>
-              <td>Withdraw — automatic withdrawals of WFISH</td>
-              <td><span class="row-actions"><button type="button" class="btn-mini" data-copy="0xac6e14b818eec3a6f265441e196492891949dcc8"><span class="copy-label">Copy</span></button><a class="btn-mini" href="https://bscscan.com/address/0xac6e14b818eec3a6f265441e196492891949dcc8" target="_blank" rel="noopener">BscScan</a></span></td>
-            </tr>
-            <tr>
-              <td>Agent ID Bonus Contract</td>
-              <td class="addr">0x5e21957337484F8AF66cA9BCDC6490de2CCb536D</td>
-              <td>5,000 WFISH sekali per dompet pemegang Binance Agent ID · 145 claimed, 855 left</td>
-              <td><span class="row-actions"><button type="button" class="btn-mini" data-copy="0x5e21957337484F8AF66cA9BCDC6490de2CCb536D"><span class="copy-label">Copy</span></button><a class="btn-mini" href="https://bscscan.com/address/0x5e21957337484F8AF66cA9BCDC6490de2CCb536D" target="_blank" rel="noopener">BscScan</a></span></td>
-            </tr>
-            <tr>
-              <td>Referral Contract</td>
-              <td class="addr">0x872eC03DB9A5C37d393383C7e25f645e3E0A0468</td>
-              <td>1.000 WFISH per teman yang sempat free-mint (free mint sudah ditutup)</td>
-              <td><span class="row-actions"><button type="button" class="btn-mini" data-copy="0x872eC03DB9A5C37d393383C7e25f645e3E0A0468"><span class="copy-label">Copy</span></button><a class="btn-mini" href="https://bscscan.com/address/0x872eC03DB9A5C37d393383C7e25f645e3E0A0468" target="_blank" rel="noopener">BscScan</a></span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="panel" style="margin-top:30px; margin-bottom:0;" aria-labelledby="harga-title">
-        <h2 id="harga-title" data-i18n="priceTitle">Initial Pool Price</h2>
-        <p class="sub" data-i18n="priceSub">The price when the PancakeSwap pool was first created.</p>
-        <p style="font-size:28px; font-weight:800; color:#f9b707; margin:10px 0 4px;"><span data-i18n="priceValue">0.00000000014394 BNB</span> <span style="font-size:15px; color:#555; font-weight:400;" data-i18n="pricePer">per 1 WFISH</span></p>
-        <p class="sub" style="margin:0;" data-i18n="priceNote">At that initial price, 2,000,000 WFISH (one paid mint) was worth 0.00028788 BNB. This is the starting price, not the current one — the live price moves with trading in the pool, so check the official pair on BscScan for the latest.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 9. GABUNG KOMUNITAS ============ -->
-  <section class="community" id="komunitas" aria-labelledby="komunitas-title">
-    <div class="container">
-      <div class="sec-head left">
-        <span class="chip">Komunitas</span>
-        <h2 id="komunitas-title">Gabung <span>Komunitas</span></h2>
-        <p class="sub">Pengumuman resmi hanya dari kanal di bawah ini. Woldfish tidak pernah meminta seed phrase, private key, atau password — siapa pun yang memintanya atas nama Woldfish adalah penipu.</p>
-      </div>
-      <div class="community-grid">
-        <div>
-          <a class="btn-big btn-tg" href="https://t.me/WorldFishmint" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 3.3 2.9 10.6c-1.3.5-1.3 1.2-.2 1.5l4.9 1.5 1.9 6c.2.7.1.9.8.9.6 0 .8-.3 1.1-.6l2.7-2.6 5.6 4.1c1 .6 1.8.3 2-.7l3.6-16.6c.3-1.4-.5-2-1.4-1.8zM8.7 13.3l10.7-6.7c.5-.3 1 .1.8.6l-9.1 8.2-.3 3.7-1.1-5.8z"/></svg>
-            Telegram — t.me/WorldFishmint
-          </a>
-          <a class="btn-big btn-x" href="https://x.com/woldfishcoins" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.2l7.3-8.3L1 2h6.5l4.4 5.9L18.9 2zm-1.1 18h1.7L6.6 3.9H4.7L17.8 20z"/></svg>
-            X — x.com/woldfishcoins
-          </a>
-        </div>
-        <div class="addr-card">
-          <h3>Alamat Kontrak Token</h3>
-          <p style="color:#ddd; margin-bottom:8px;">Selalu periksa alamat ini di BscScan sebelum bertransaksi.</p>
-          <div class="addr-value">0x05492d04c520677cc37fff0f38e3061ee25ff301</div>
-          <button type="button" class="btn-mini" data-copy="0x05492d04c520677cc37fff0f38e3061ee25ff301"><span class="copy-label">Copy</span></button>
-          <a class="btn-mini" href="https://bscscan.com/address/0x05492d04c520677cc37fff0f38e3061ee25ff301" target="_blank" rel="noopener">BscScan</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 10. 4 CARA DAPAT WFISH ============ -->
-  <section class="padding bg-grey bd-bottom" id="cara" aria-labelledby="cara-dapat-title">
-    <div class="container">
-      <div class="sec-head">
-        <span class="chip">Cara Dapat</span>
-        <h2 id="cara-dapat-title">4 Cara Dapat <span>WFISH</span></h2>
-        <p>Empat jalan resmi untuk mendapatkan WFISH — tanpa janji manis, harga mengikuti pool.</p>
-      </div>
-      <div class="grid-4">
-        <div class="way-card wrap-ic">
-          <div class="way-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2.2 0 2.9 6 1.6 6 4.1 0 1.3-1.3 2.2-3 2.2-1.3 0-2.4-.5-3-1.5"/></svg></div>
-          <h3>Paid Mint</h3>
-          <div class="way-price">0.0002 BNB<small>per mint</small></div>
-          <ul>
-            <li>2,000,000 WFISH langsung</li>
-            <li>1 Woldfish NFT</li>
-            <li>Bonus 1,000 WFISH/hari × 7 hari</li>
-            <li>Bisa diulang selama kuota ada</li>
-          </ul>
-          <a class="btn btn-gold" href="mint.html">Mint</a>
-        </div>
-        <div class="way-card wrap-ic">
-          <div class="way-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4"/><path d="M12 8v13M5 12v9h14v-9"/><path d="M12 8a2.5 2.5 0 1 1 2.5-2.5C14.5 7 12 8 12 8zM12 8a2.5 2.5 0 1 0-2.5-2.5C9.5 7 12 8 12 8z"/></svg></div>
-          <h3>Bonus Harian</h3>
-          <div class="way-price">1,000 WFISH<small>per hari × 7 hari</small></div>
-          <ul>
-            <li>Ikut setiap paid mint</li>
-            <li>Total 7,000 WFISH per mint</li>
-            <li>Klaim kapan saja dari panel mint</li>
-            <li>Ditambah bonus Agent ID 5,000 WFISH</li>
-          </ul>
-          <a class="btn btn-gold" href="mint.html">Klaim Bonus</a>
-        </div>
-        <div class="way-card wrap-ic">
-          <div class="way-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
-          <h3>Beli di Pool</h3>
-          <div class="way-price">Harga Pool<small>PancakeSwap V2</small></div>
-          <ul>
-            <li>Pair WFISH/BNB di PancakeSwap</li>
-            <li>Harga mengikuti pool</li>
-            <li>LP burned — pool terkunci selamanya</li>
-            <li>Cek pair resmi di BscScan dulu</li>
-          </ul>
-          <a class="btn btn-gold" href="https://bscscan.com/address/0x38C36a2Ea9B80c984f8ec51Bc71a1019E53C92b5" target="_blank" rel="noopener">Buka PancakeSwap</a>
-        </div>
-        <div class="way-card wrap-ic">
-          <div class="way-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></div>
-          <h3>Beli NFT</h3>
-          <div class="way-price">100,000 WFISH<small>+ 0.00003 BNB</small></div>
-          <ul>
-            <li>1 Woldfish NFT</li>
-            <li>Bayar pakai WFISH, bukan BNB penuh</li>
-            <li>Tanpa payout WFISH &amp; tanpa bonus harian</li>
-            <li>Dari panel Paid Mint di atas</li>
-          </ul>
-          <a class="btn btn-gold" href="mint.html">Beli NFT</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 11. BUKTI KOMUNITAS ============ -->
-  <section class="padding proof bd-bottom" aria-labelledby="bukti-title">
-    <div class="container">
-      <div class="sec-head">
-        <span class="chip" style="background:#f9b707; color:#0b2a4a;">Bukti</span>
-        <h2 id="bukti-title">Yang Sudah <span>Terbukti</span></h2>
-        <p style="color:#ddd;">Bukan testimoni — ini fakta yang bisa dicek siapa saja di blockchain dan kanal resmi.</p>
-      </div>
-      <div class="proof-grid">
-        <div class="proof-card">
-          <div class="q-ic">“</div>
-          <p>Woldfish masuk Binance Agent ID Hackathon. Bonus 5.000 WFISH untuk pemegang Agent ID — 145 sudah diklaim dari 1.000.</p>
-          <div class="proof-avatar"><img src="assets/wfish-coin.webp" alt="Woldfish coin" width="90" height="90" /></div>
-          <div class="p-name">Binance Agent ID Hackathon</div>
-          <div class="p-role">Disubmit 20 November 2026</div>
-        </div>
-        <div class="proof-card">
-          <div class="q-ic">“</div>
-          <p>Token LP dibakar 20 November 2026. Pool WFISH/BNB terkunci selamanya — tidak ada yang bisa menarik likuiditasnya.</p>
-          <div class="proof-avatar"><span>✓</span></div>
-          <div class="p-name">Pool Terkunci — LP Burned</div>
-          <div class="p-role">Bukti di BscScan</div>
-        </div>
-        <div class="proof-card">
-          <div class="q-ic">“</div>
-          <p>Komunitas resmi di X (@woldfishcoins) dan Telegram (t.me/WorldFishmint). Semua kontrak terverifikasi Sourcify Perfect Match.</p>
-          <div class="proof-avatar"><span>W</span></div>
-          <div class="p-name">Komunitas X &amp; Telegram</div>
-          <div class="p-role">Kanal resmi Woldfish</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 12. UPDATE & BERITA ============ -->
-  <section class="padding bd-bottom" id="update" aria-labelledby="update-title">
-    <div class="container">
-      <div class="sec-head">
-        <span class="chip">Update</span>
-        <h2 id="update-title">Update &amp; <span>Berita</span></h2>
-        <p>Tiga perubahan nyata terakhir di proyek Woldfish.</p>
-      </div>
-      <div class="grid-3">
-        <article class="news-card">
-          <div class="news-img"><img src="assets/sea-backdrop.webp" alt="Laut — latar Woldfish" width="800" height="450" loading="lazy" /></div>
-          <div class="news-body">
-            <h3>Reset 1 Desember — Situs Disetting Ulang</h3>
-            <p class="meta"><span>1 Desember 2026</span> · Pengumuman</p>
-            <p>Semua event dan fitur lama dihapus dari situs; situs disetting ulang menjadi halaman website biasa. Kontrak on-chain tidak disentuh.</p>
-            <a class="read-more" href="whitepaper.html">Baca Whitepaper v1.4 →</a>
-          </div>
-        </article>
-        <article class="news-card">
-          <div class="news-img"><img src="assets/wfish-coin.webp" alt="Koin emas Woldfish" width="800" height="450" loading="lazy" /></div>
-          <div class="news-body">
-            <h3>Pool +51% — Tambah Likuiditas 1 Desember</h3>
-            <p class="meta"><span>1 Desember 2026</span> · Pool</p>
-            <p>0,0004 BNB + 9.923.714,5 WFISH masuk pool. Pool kini 29.218.781,9 WFISH + 0,0011777 BNB — naik 51% dari sebelumnya.</p>
-            <a class="read-more" href="#pool">Lihat Pool →</a>
-          </div>
-        </article>
-        <article class="news-card">
-          <div class="news-img"><img src="assets/cover.jpg" alt="Sampul Woldfish" width="800" height="450" loading="lazy" /></div>
-          <div class="news-body">
-            <h3>Mint Berbayar Only</h3>
-            <p class="meta"><span>1 Desember 2026</span> · Mint</p>
-            <p>Sekarang hanya ada mint berbayar: 0,0002 BNB untuk 2.000.000 WFISH + 1 NFT + bonus 7 hari.</p>
-            <a class="read-more" href="mint.html">Mint Sekarang →</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 13. STRIP TERVERIFIKASI ============ -->
-  <div class="verified-strip" aria-label="Verified by">
-    <div class="container">
-      <span class="verify-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M9 11.5l2 2 4-4.5"/></svg><span>Sourcify<small>4/4 Perfect Match</small></span></span>
-      <span class="verify-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>BscScan<small>Semua kontrak bisa dicek</small></span></span>
-      <span class="verify-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg><span>PancakeSwap<small>Pair WFISH/BNB V2</small></span></span>
-      <span class="verify-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2.2 0 2.9 6 1.6 6 4.1 0 1.3-1.3 2.2-3 2.2-1.3 0-2.4-.5-3-1.5"/></svg><span>BNB Chain<small>BNB Smart Chain</small></span></span>
-    </div>
-  </div>
   </main>
 
   <!-- ============ 14. FOOTER WIDGET 3 KOLOM ============ -->
@@ -540,7 +271,6 @@
     </div>
   </footer>
 
-  <!-- WalletConnect overlay -->
   <script>
     // Beranda: hanya logika bahasa minimal (kamus I18N + LANG_META dari
     // reset-01dec/index.html) + tombol salin. Logika mint tinggal di mint.html.

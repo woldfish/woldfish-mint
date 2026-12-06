@@ -130,13 +130,13 @@ input, select, textarea { font-family: inherit; }
   border-bottom: 1px solid rgba(255,255,255,.2);
   position: sticky; top: 0; z-index: 50;
 }
-.site-header .container { display: flex; align-items: center; gap: 20px; min-height: 72px; }
+.site-header .container { display: flex; align-items: center; gap: 8px 20px; min-height: 72px; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 10px; flex: none; }
 .brand img { width: 44px; height: 44px; border-radius: 50%; }
 .brand-name { font-size: 22px; font-weight: 900; text-transform: uppercase; letter-spacing: -.5px; color: #fff; }
 .brand-name span { color: #f9b707; }
-.main-nav { margin-left: auto; }
-.main-nav ul { display: flex; gap: 4px; }
+.main-nav { order: 3; flex-basis: 100%; margin: 0; }
+.main-nav ul { display: flex; gap: 4px; flex-wrap: wrap; }
 .main-nav a {
   display: block; padding: 13px 10px; font-size: 14px; font-weight: 700;
   text-transform: uppercase; color: #fff;
@@ -148,7 +148,7 @@ input, select, textarea { font-family: inherit; }
   width: 46px; height: 46px; padding: 10px;
 }
 .nav-toggle span { display: block; height: 3px; background: #0b2a4a; margin: 5px 0; border-radius: 2px; }
-.lang-wrap { display: flex; align-items: center; gap: 6px; color: #cfd8e3; flex: none; }
+.lang-wrap { display: flex; align-items: center; gap: 6px; color: #cfd8e3; flex: none; margin-left: auto; }
 .lang-wrap svg { width: 18px; height: 18px; }
 .lang-select {
   border: 1px solid rgba(255,255,255,.3); border-radius: 2px; background: rgba(7,30,51,.6); color: #fff;
